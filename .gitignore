@@ -1,0 +1,11 @@
+data/
+models/*.pkl
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.egg-info/
+.env
+.streamlit/secrets.toml
+RESUME_AND_VIVA_GUIDE.md
